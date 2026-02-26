@@ -1,0 +1,228 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  width: 100%;
+  height: 100%;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+}
+
+.wrapper{
+    width: 100%;
+    position: relative;
+}
+
+.flex{
+    display: flex;
+}
+
+.column{
+    flex-direction: column;
+}
+
+.page{
+    height:100vh;
+    width: 100vw;
+}
+
+.pageLeft{
+    height: 100%;
+    width: 20%;
+    background-color: white;
+    position: fixed;
+    left: 0;
+}
+
+.pageRight{
+    height: 100%;
+    width: calc(100% - 20%);
+    position: fixed;
+    right: 0;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+}
+
+.pageRightCont{
+    background-color: #f0f0f0;
+    height: 100%;
+    width: 100%;
+    padding: 30px;
+    border-radius: 40px;
+    gap: 20px;
+    overflow: hidden;
+}
+
+.topNav{
+    justify-content: space-between;
+}
+
+.searchbar{
+    align-items: center;
+    background-color: white;
+    width: 350px;
+    border-radius: 999px;
+    padding: 3px 20px;
+    color: grey;
+    /* padding: 10px 20px; */
+}
+
+.searchbar input{
+    border: none;
+    padding: 10px 20px;
+}
+
+.searchbar input::placeholder{
+    font-size: 16px;
+}
+
+.buttons{
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    font-size: 30px;
+}
+
+.postBtn{
+    font-size: 16px;
+    padding: 8px 20px;
+    background-color: #ED086E;
+    color: white; 
+    justify-content: center;
+    align-items: center;
+    border-radius: 999px;
+    gap: 10px;
+}
+
+.headingStories{
+    font-size: 28px;
+    font-weight: 600;
+}
+
+.bottomNav{
+    gap: 20px;
+    height: 22%;
+}
+
+.storyCont{
+    display: flex;
+    align-items: center;
+    height: 100%;
+    overflow-x: auto;
+}
+
+.circleBlock{
+    height: 100%;
+    width: 100%;
+    justify-content: center;
+    padding: 20px;
+    align-items: center;
+    gap: 6px;
+}
+
+.backCircle{
+    height: 90px;
+    width: 90px;
+    border-radius: 90px;
+    border: 2px solid #ED086E;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.imgCover{
+    overflow: hidden;
+    border-radius: 80px;
+    height: 80px;
+    width: 80px;
+}
+
+::-webkit-scrollbar {
+  width: 0px;
+  height: 0px;
+}
+
+.feedCont{
+    gap: 10px;
+    height: 100%;
+    width: 100%;
+}
+
+.feedParts{
+    gap: 20px;
+}
+
+.feedBox{
+    gap: 20px;
+    width: 100%;
+    
+    padding: 10px;
+    overflow-y: scroll;
+}
+
+.feedPart1, .feedPart3{
+    width: calc(100% / 2.5);
+}
+
+.feedPart2{
+    width: calc(100% - 100%/2.5);
+}
+
+
+.postBox{
+    width: 100%;
+    height: 80px;
+    background-color: white;
+
+    border-radius: 10px;
+    padding: 10px;
+    flex-shrink: 0;
+}
+
+.pageLeft{
+    padding: 35px 0px 35px 30px;
+}
+
+.pfpDiv{
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    padding: 30px ;
+}
+
+.pfpImg{
+    height: 120px;
+    width: 120px;
+    overflow: hidden;
+    border-radius: 120px;
+    border: 1px solid salmon;
+}
+
+.name{
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.pfpText{
+    justify-content: center;
+    align-items: center;
+}
+
+.usernameMain{
+    color: rgb(71, 71, 71);
+    font-size: 14px;
+}
+
+.followersCont{
+    width: 100%;
+    justify-content: space-between;
+}
+
+.followersBox{
+    justify-content: center;
+    align-items: center;
+}
